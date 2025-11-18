@@ -1,0 +1,25 @@
+moveit_setup_assistant_config:
+  urdf:
+    package: eli_cs_robot_description
+    relative_path: urdf/cs.urdf.xacro
+  srdf:
+    relative_path: config/cs.srdf
+  package_settings:
+    author_name: 123
+    author_email: 123@qq.com
+    generated_timestamp: 1763274558
+  control_xacro:
+    command:
+      - position
+    state:
+      - position
+      - velocity
+  modified_urdf:
+    xacros:
+      - control_xacro
+  control_xacro:
+    command:
+      - position
+    state:
+      - position
+      - velocity
